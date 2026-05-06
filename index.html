@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Header -->
+<header>
+    <h1>Suruchi Kumari</h1>
+    <p>Web Developer</p>
+</header>
+
+<!-- Navigation -->
+<nav>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- Main Content -->
+<main>
+
+    <!-- About Section -->
+    <article id="about">
+        <h2>About Me</h2>
+        <p>Hello! I am a beginner web developer learning HTML, CSS, and JavaScript.</p>
+        <button onclick="changeText()">Click Me</button>
+        <p id="demo"></p>
+    </article>
+
+    <!-- Projects Section -->
+    <article id="projects">
+        <h2>My Projects</h2>
+        <div class="grid-container">
+            <div class="card">Project 1</div>
+            <div class="card">Project 2</div>
+            <div class="card">Project 3</div>
+        </div>
+    </article>
+
+    <!-- Contact Section -->
+    <article id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Enter Name"><br>
+            <input type="email" id="email" placeholder="Enter Email"><br>
+            <button type="submit">Submit</button>
+        </form>
+        <p id="error"></p>
+    </article>
+
+</main>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 My Portfolio</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
